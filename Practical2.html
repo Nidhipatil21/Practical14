@@ -1,62 +1,33 @@
-Code:   HTML : -   
 <html>
-    <head>
-        <style>  
-        body{
-            background-color:lightblue;
-            background-image: url(https://images.contentstack.io/v3/assets/bltcedd8dbd5891265b/blt5f18c2119ce26485/6668df65db90945e0caf9be6/beautiful-flowers-lotus.jpg?q=70&width=3840&auto=webp);
-            background-size: 400px 400px;
-            background-repeat: no-repeat;
-            background-position: center;
-            height: 100px;
-            width: 100px;
-              
-        
-        } 
-        
-        h1{
-            color: black;
-            font-style: italic;
-            border: 4px 10px dotted blue;
-        }
-        p{ outline:  4px solid rgb(255, 208, 0);
-            width: 200px;
-            height: 200px;
-            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-            color: brown;
-            box-sizing: border-box1 10px;
-        }
-        .redbutton{
-            color: darksalmon;
-            border: 2px black;
-            height: 100px;
-            width: 100px;
-            background-color: rgb(125, 238, 144);
+<body>
 
-        }
-        a:hover{
-            color: rgb(248, 21, 135);
-        } 
-        
-        a:active{
-            color: darkorchid;
-        }
+<head>
+    <h1>This is input</h1>
+    <form action="https://yce.edu/">
+        <fieldset>
+            <legend>WELCOME</legend>
+            <label for="fname">Student name </label><br>
+            <input type="text" name="fname" id="fname"><br>
 
+            <label for="fname" type="number">roll no</label><br>
+            <input type="number" name="fname" id="fname"><br>
 
+            <label for="fname">select the roll number</label><br>
+            <p>choose a year</p>
+            <select name="year" id="year" size="4" multiple>
+                <option value="first" selected>first</option>
+                <option value="second">second</option>
+                <option value="third">third</option>
+                <option value="forth">forth</option>
+            </select><br>
 
-        </style>
-    </head>
-    <body>
-        <h1>Learning css</h1>
-        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit culpa necessitatibus est beatae! Magnam nesciunt facilis eos doloremque laborum, dignissimos, doloribus provident eius, sequi in vitae cumque! Autem, quae sit.</p>
-        <button class="redbutton"><a href="https://www.w3schools.com/css/" >Click Me</a> </button>
-        <span style="cursor: all-scroll;">This new cursor</span>
-        <span style="cursor: zoom-in;">ZOOM IN</span>
+            <input type="submit" name="" id=""><br><br>
+            <textarea name="fname" id="feedback" rows="5" cols="20">Enter your feedback:</textarea>
+            <input type="submit" name="" id=""><br><br>
+            <button type="button" onclick="alert('This is your submission link')"></button>
+        </fieldset>
+    </form>
+</head>
 
-
-    </body>
+</body>
 </html>
-
-
-
-
